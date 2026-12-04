@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практическая № 26. Таймеры</title>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Практическая № 26. Таймеры</h1>
+      <p>Веткаль Михаил Максимович · ИС31В</p>
+    </header>
+    <nav><a href="../index.html">Все практические</a></nav>
+
+    <section>
+      <h2>Счётчик setInterval</h2>
+      <label for="interval-value">Секунды (начальное значение 1)</label>
+      <input id="interval-value" readonly value="1">
+      <button id="interval-start">Запустить</button>
+      <button id="interval-stop" disabled>Остановить</button>
+    </section>
+    <section>
+      <h2>Оповещение с задержкой</h2>
+      <button id="schedule">Показать «!» через 3 секунды</button>
+      <p>Один вызов <code>setTimeout</code> выполняет обработчик один раз после задержки.</p>
+    </section>
+    <section>
+      <h2>Рекурсивный счётчик</h2>
+      <label for="recursive-value">Значение счётчика</label>
+      <input id="recursive-value" readonly value="1">
+      <button id="recursive-start">Считать до 10</button>
+      <button id="recursive-stop" disabled>Остановить</button>
+      <p>Функция увеличивает счётчик и планирует свой следующий вызов через секунду, пока значение меньше 10. Для отмены ожидающего вызова используется <code>clearTimeout</code> с его идентификатором.</p>
+    </section>
+    <section>
+      <h2>Текстовый слайдер</h2>
+      <p id="slide">Первый текст</p>
+      <button id="slides">Приостановить</button>
+    </section>
+
+  </main>
+</body>
+</html>

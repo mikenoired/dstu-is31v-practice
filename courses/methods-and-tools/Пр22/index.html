@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практическая № 22. Арифметический калькулятор</title>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Практическая № 22. Арифметический калькулятор</h1>
+      <p>Веткаль Михаил Максимович · ИС31В</p>
+    </header>
+    <nav><a href="../index.html">Все практические</a></nav>
+
+    <section>
+      <h2 id="calc-title">Введите два числа</h2>
+      <form id="calculator" aria-labelledby="calc-title" novalidate>
+        <p><label for="n1">Первое число (обязательно)</label><br><input id="n1" inputmode="decimal" required></p>
+        <p><label for="n2">Второе число (обязательно)</label><br><input id="n2" inputmode="decimal" required></p>
+        <button type="submit" value="plus">Сложить</button>
+        <button type="submit" value="minus">Вычесть</button>
+        <button type="submit" value="times">Умножить</button>
+        <button type="submit" value="divide">Разделить</button>
+      </form>
+      <p><output id="out" for="n1 n2" aria-live="polite">Результат:</output></p>
+    </section>
+
+  </main>
+</body>
+</html>

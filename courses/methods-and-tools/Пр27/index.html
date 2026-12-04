@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практическая № 27. Работа с DOM</title>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Практическая № 27. Работа с DOM</h1>
+      <p>Веткаль Михаил Максимович · ИС31В</p>
+    </header>
+    <nav><a href="../index.html">Все практические</a></nav>
+
+    <section><h2>Добавление в конец страницы</h2><button id="append">Добавить строку</button></section>
+    <section id="insert-area"><h2>Добавление перед узлом</h2><button id="insert">Вставить перед строкой</button><p id="reference">Исходная строка</p></section>
+    <section><h2>Удаление узла</h2><button id="create">Добавить</button><button id="remove-known">Удалить через известного родителя</button><button id="remove-parent">Удалить через parentNode</button><div id="removable"></div></section>
+    <section>
+      <h2 id="list-title">Маркированный список</h2>
+      <form id="list-form" aria-labelledby="list-title"><label for="item">Новый пункт</label><input id="item" required><button type="submit">Добавить</button></form>
+      <ul id="items"><li>Первый пункт <button type="button">Удалить</button></li><li>Второй пункт <button type="button">Удалить</button></li></ul>
+    </section>
+    <section>
+      <h2 id="table-title">Динамическая таблица</h2>
+      <table id="table">
+        <thead><tr><th scope="col">Номер</th><th scope="col">Значение</th><th scope="col">Отметить</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <form id="row-form" aria-labelledby="table-title"><label for="entry">Значение</label><input id="entry"><button type="submit">Добавить строку</button><button type="button" id="delete-rows">Удалить отмеченные</button></form>
+    </section>
+    <div id="page-end" aria-live="polite"></div>
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практическая № 30. Слайдеры изображений</title>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Практическая № 30. Слайдеры изображений</h1>
+      <p>Веткаль Михаил Максимович · ИС31В</p>
+    </header>
+    <nav><a href="../index.html">Все практические</a></nav>
+
+    <section>
+      <h2>Ручной сдвиг полосы</h2>
+      <div id="slider" class="thumbnail-slider">
+        <div id="strip" class="strip">
+          <img src="Img/hulk.png" alt="Халк"><img src="Img/im.png" alt="Железный человек">
+          <img src="Img/im2.png" alt="Железный человек в полёте"><img src="Img/kitty.png" alt="Китти">
+          <img src="Img/leo.png" alt="Леонардо"><img src="Img/mt.png" alt="Черепашка-ниндзя">
+          <img src="Img/thor.png" alt="Тор">
+        </div>
+      </div>
+      <button id="left">Сдвиг влево</button>
+      <button id="right">Сдвиг вправо</button>
+    </section>
+    <section>
+      <h2>Автоматический сдвиг полосы</h2>
+      <div class="thumbnail-slider"><div id="automatic-strip" class="strip"></div></div>
+      <button id="toggle-strip">Приостановить полосу</button>
+    </section>
+    <section>
+      <h2>Слайдер из пяти фотографий</h2>
+      <figure>
+        <img id="gallery" class="gallery-image" src="gallery/1.jpg" alt="Земля">
+        <figcaption id="caption">1 из 5 · Земля</figcaption>
+      </figure>
+      <button id="prev">Предыдущая</button>
+      <button id="next">Следующая</button>
+      <button id="toggle-gallery">Приостановить фото</button>
+    </section>
+
+  </main>
+</body>
+</html>

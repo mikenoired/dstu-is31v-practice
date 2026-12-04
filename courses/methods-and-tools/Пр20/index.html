@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практическая № 20. Операторы управления и Math</title>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Практическая № 20. Операторы управления и Math</h1>
+      <p>Веткаль Михаил Максимович · ИС31В</p>
+    </header>
+    <nav><a href="../index.html">Все практические</a></nav>
+
+    <section>
+      <h2>Сравнение и учебный пароль</h2>
+      <button id="compare">Сравнить целые числа</button>
+      <button id="password">Проверить пароль</button>
+      <p>Учебный пароль <code>js20</code>.</p>
+    </section>
+    <section><h2>Десять линий</h2><div id="lines"></div></section>
+    <section>
+      <h2>Степени двойки</h2>
+      <table>
+        <thead><tr><th scope="col">Степень</th><th scope="col">Результат</th></tr></thead>
+        <tbody>
+          <script>
+            for (let power = 0; power <= 5; power++) {
+                document.write(`<tr><td>2<sup>${power}</sup></td><td>${Math.pow(2, power)}</td></tr>`);
+            }
+          </script>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Контрольные вопросы</h2>
+      <ol>
+        <li>Для проверки вариантов используется <code>if…else</code>, для повторения — <code>for</code>.</li>
+        <li><code>parseInt</code> переводит начало строки в целое число в указанной системе счисления. Полный формат входа проверяется отдельно.</li>
+        <li>Математические операции выполняет объект <code>Math</code>.</li>
+        <li><code>document.write</code> вставляет разметку при разборе HTML. Вызов после загрузки страницы может заменить весь документ.</li>
+      </ol>
+    </section>
+
+  </main>
+</body>
+</html>

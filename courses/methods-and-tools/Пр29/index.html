@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практическая № 29. Работа с событиями</title>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Практическая № 29. Работа с событиями</h1>
+      <p>Веткаль Михаил Максимович · ИС31В</p>
+    </header>
+    <nav><a href="../index.html">Все практические</a></nav>
+
+    <section>
+      <h2>Нажатие на изображение</h2>
+      <button type="button" class="photo"><img class="preview" src="../Пр30/Img/hulk.png" alt="Халк"></button>
+      <button type="button" class="photo"><img class="preview" src="../Пр30/Img/kitty.png" alt="Китти"></button>
+      <button type="button" class="photo"><img class="preview" src="../Пр30/Img/thor.png" alt="Тор"></button>
+    </section>
+    <section>
+      <h2>Наведение на ссылки</h2>
+      <p>Текст всплывающей подсказки: <a class="with-title" href="https://developer.mozilla.org/">MDN</a>, <a class="with-title" href="https://www.w3.org/">W3C</a>.</p>
+      <p>Адрес дописывается при каждом наведении: <a class="with-address" href="https://example.org/">Пример</a>.</p>
+      <p>Адрес дописывается только однажды: <a class="address-once" href="https://example.com/">Пример</a>.</p>
+    </section>
+    <section>
+      <h2>Потеря фокуса и первое нажатие</h2>
+      <label>Первое поле <input class="event-input" value="1"></label>
+      <label>Второе поле <input class="event-input" value="2"></label>
+      <label>Третье поле <input class="event-input" value="3"></label>
+      <p id="test" aria-live="polite"></p>
+    </section>
+    <section>
+      <h2>Чередование обработчиков</h2>
+      <div class="event-tile" role="button" tabindex="0">Первый блок</div>
+      <div class="event-tile" role="button" tabindex="0">Второй блок</div>
+      <div class="event-tile" role="button" tabindex="0">Третий блок</div>
+    </section>
+    <section id="paragraphs">
+      <h2>Самостоятельное задание</h2>
+      <p class="one">Element 1</p>
+      <p class="one">Element 2</p>
+      <p class="one">Element 3</p>
+      <p>Element 4</p>
+      <p>Element 5</p>
+    </section>
+
+  </main>
+</body>
+</html>
